@@ -7,7 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>is</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:00:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:56:26 +0000</lastBuildDate>
+    <item>
+      <title>„Við erum sterkir foreldrar“ Reynsla foreldra af foreldrahlutverkinu þegar fullorðnir einhverfir einstaklingar þeirra hafa náð sjálfræðisaldri</title>
+      <link>https://skemman.is/handle/1946/54647</link>
+      <description>„Við erum sterkir foreldrar“ Reynsla foreldra af foreldrahlutverkinu þegar fullorðnir einhverfir einstaklingar þeirra hafa náð sjálfræðisaldri - Margrét Bára Jóhönnudóttir 1990-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54647</guid>
+    </item>
     <item>
       <title>Er kynjuð verkaskipting innan heimila að víkja?: Breytingar á viðhorfi til fæðingarorlofs, kynjajafnréttis og verkaskiptingar innan heimila frá árunum 2013 til 2024.</title>
       <link>https://skemman.is/handle/1946/54645</link>
@@ -151,12 +157,6 @@
       <link>https://skemman.is/handle/1946/54622</link>
       <description>Að verða faðir í fyrsta skiptið: upplifun feðra af föðurhlutverkinu og fæðingarorlofi - Birta Rós Þrastardóttir 2000-</description>
       <guid isPermaLink="false">https://skemman.is/handle/1946/54622</guid>
-    </item>
-    <item>
-      <title>Þátttaka í Opna leikskóla Memmm og andleg líðan foreldra barna á aldrinum 0-2 ára</title>
-      <link>https://skemman.is/handle/1946/54621</link>
-      <description>Þátttaka í Opna leikskóla Memmm og andleg líðan foreldra barna á aldrinum 0-2 ára - Bergdís Rúnarsdóttir 2003-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54621</guid>
     </item>
   </channel>
 </rss>
