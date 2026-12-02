@@ -7,7 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>is</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:56:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:31:01 +0000</lastBuildDate>
+    <item>
+      <title>Design and Implementation of a Low-Power LoRa Wireless Sensor Mesh Network with Cloud Storage for Monitoring Soil Conditions on Icelandic Turf Roofs</title>
+      <link>https://skemman.is/handle/1946/54648</link>
+      <description>Design and Implementation of a Low-Power LoRa Wireless Sensor Mesh Network with Cloud Storage for Monitoring Soil Conditions on Icelandic Turf Roofs - Jezreel Valle Tan 1998-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54648</guid>
+    </item>
     <item>
       <title>„Við erum sterkir foreldrar“ Reynsla foreldra af foreldrahlutverkinu þegar fullorðnir einhverfir einstaklingar þeirra hafa náð sjálfræðisaldri</title>
       <link>https://skemman.is/handle/1946/54647</link>
@@ -151,12 +157,6 @@
       <link>https://skemman.is/handle/1946/54618</link>
       <description>Á milli skyldu og úrræða: Velferðartengd verkefni starfsfólks grunnskóla og farsældarlögin - Sverrir Ásthildarson Einarsson 1978-</description>
       <guid isPermaLink="false">https://skemman.is/handle/1946/54618</guid>
-    </item>
-    <item>
-      <title>Að verða faðir í fyrsta skiptið: upplifun feðra af föðurhlutverkinu og fæðingarorlofi</title>
-      <link>https://skemman.is/handle/1946/54622</link>
-      <description>Að verða faðir í fyrsta skiptið: upplifun feðra af föðurhlutverkinu og fæðingarorlofi - Birta Rós Þrastardóttir 2000-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54622</guid>
     </item>
   </channel>
 </rss>
