@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>is</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:04:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:42:01 +0000</lastBuildDate>
+    <item>
+      <title>"Takk mamma og pabbi" Jákvæð upplifun af uppeldi í æsku og áhrif þess á fullorðinsár</title>
+      <link>https://skemman.is/handle/1946/54649</link>
+      <description>"Takk mamma og pabbi" Jákvæð upplifun af uppeldi í æsku og áhrif þess á fullorðinsár - Anna Karen Scheving Ellertsdóttir 1987-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54649</guid>
+    </item>
+    <item>
+      <title>Langvinn lungnateppa: Áhrif vannæringar og úrræði</title>
+      <link>https://skemman.is/handle/1946/54650</link>
+      <description>Langvinn lungnateppa: Áhrif vannæringar og úrræði - Guðrún Hlín Bragadóttir 1979-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54650</guid>
+    </item>
     <item>
       <title>Design and Implementation of a Low-Power LoRa Wireless Sensor Mesh Network with Cloud Storage for Monitoring Soil Conditions on Icelandic Turf Roofs</title>
       <link>https://skemman.is/handle/1946/54648</link>
@@ -145,18 +157,6 @@
       <link>https://skemman.is/handle/1946/54615</link>
       <description>„Eins og rússíbani":  Upplifun kvenna af breytingaskeiðinu og áhrif þess á líðan, sjálfsmynd, daglegt líf og starfsgetu - Svanhildur Anna Gestsdóttir 1984-</description>
       <guid isPermaLink="false">https://skemman.is/handle/1946/54615</guid>
-    </item>
-    <item>
-      <title>Hvernig sinna ólík sveitarfélög þjónustu við heimilislausa einstaklinga með miklar og flóknar þjónustuþarfir?</title>
-      <link>https://skemman.is/handle/1946/54617</link>
-      <description>Hvernig sinna ólík sveitarfélög þjónustu við heimilislausa einstaklinga með miklar og flóknar þjónustuþarfir? - Andrea Ósk Sigurðardóttir 1998-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54617</guid>
-    </item>
-    <item>
-      <title>Á milli skyldu og úrræða: Velferðartengd verkefni starfsfólks grunnskóla og farsældarlögin</title>
-      <link>https://skemman.is/handle/1946/54618</link>
-      <description>Á milli skyldu og úrræða: Velferðartengd verkefni starfsfólks grunnskóla og farsældarlögin - Sverrir Ásthildarson Einarsson 1978-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54618</guid>
     </item>
   </channel>
 </rss>
