@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>is</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:11:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:14:42 +0000</lastBuildDate>
+    <item>
+      <title>Benni-Bot: Dynamic spherical rolling robot with extensible legs capable of traversing rocky terrain</title>
+      <link>https://skemman.is/handle/1946/54657</link>
+      <description>Benni-Bot: Dynamic spherical rolling robot with extensible legs capable of traversing rocky terrain - Benedikt Jökull Helgason 2000-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54657</guid>
+    </item>
+    <item>
+      <title>Indoor Environmental Disturbance Detection for Air Quality Decision Support</title>
+      <link>https://skemman.is/handle/1946/54658</link>
+      <description>Indoor Environmental Disturbance Detection for Air Quality Decision Support - Karl Aron Bender 1992-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54658</guid>
+    </item>
     <item>
       <title>Spectrally Sensing the Forest for the Trees: Assessing the Feasibility of Reflectance Spectroscopy for Quantification of Forest Carbon</title>
       <link>https://skemman.is/handle/1946/54654</link>
@@ -145,18 +157,6 @@
       <link>https://skemman.is/handle/1946/54637</link>
       <description>„Ég vissi nákvæmlega hvað ég ætlaði ekki að gera“: Upplifun foreldra af foreldrahlutverkinu í skugga tilfinningalegs ofbeldis í eigin æsku - Matthildur Birta Sveinsdóttir 2001-</description>
       <guid isPermaLink="false">https://skemman.is/handle/1946/54637</guid>
-    </item>
-    <item>
-      <title>Upplifun aðstandenda af útskriftarferli af sjúkrahúsi: samskipti, stuðningur og samfella þjónustu</title>
-      <link>https://skemman.is/handle/1946/54642</link>
-      <description>Upplifun aðstandenda af útskriftarferli af sjúkrahúsi: samskipti, stuðningur og samfella þjónustu - María Guðmundsdóttir 2000-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54642</guid>
-    </item>
-    <item>
-      <title>Er viðeigandi að vinna með barn og foreldri sem hefur beitt það ofbeldi saman í meðferð? Viðhorf fagfólks til sameiginlegrar meðferðar barns og foreldris og áframhaldandi búsetu eftir ofbeldi</title>
-      <link>https://skemman.is/handle/1946/54640</link>
-      <description>Er viðeigandi að vinna með barn og foreldri sem hefur beitt það ofbeldi saman í meðferð? Viðhorf fagfólks til sameiginlegrar meðferðar barns og foreldris og áframhaldandi búsetu eftir ofbeldi - Linda Elín Kjartansdóttir 1998-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54640</guid>
     </item>
   </channel>
 </rss>
