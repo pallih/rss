@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>is</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:07:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:41:11 +0000</lastBuildDate>
+    <item>
+      <title>Assessing the feasibility of photo-ID of harbour porpoises (Phocoena phocoena) from opportunistic observations</title>
+      <link>https://skemman.is/handle/1946/54680</link>
+      <description>Assessing the feasibility of photo-ID of harbour porpoises (Phocoena phocoena) from opportunistic observations - Kristín Matthildur Úlfarsdóttir 2004-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54680</guid>
+    </item>
+    <item>
+      <title>Fjármögnun nýsköpunarfyrirtækja. Áhrif styrkveitingar úr Tækniþróunarsjóði á fjármögnun íslenskra nýsköpunarfyrirtækja</title>
+      <link>https://skemman.is/handle/1946/54681</link>
+      <description>Fjármögnun nýsköpunarfyrirtækja. Áhrif styrkveitingar úr Tækniþróunarsjóði á fjármögnun íslenskra nýsköpunarfyrirtækja - Sindri Freyr Jóhannsson 2002-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54681</guid>
+    </item>
     <item>
       <title>Heimilisofbeldi Hvenær er brot í nánu sambandi stórfellt? Mörk 1. og 2. mgr. 218. gr. b almennra hegningarlaga og samanburður við 282. og 283. gr. norsku hegningarlaganna</title>
       <link>https://skemman.is/handle/1946/54676</link>
@@ -15,16 +27,16 @@
       <guid isPermaLink="false">https://skemman.is/handle/1946/54676</guid>
     </item>
     <item>
-      <title>An IoT-based streetlight Y-axis surveillance system for pole fall detection S.L.Y.S.</title>
-      <link>https://skemman.is/handle/1946/54677</link>
-      <description>An IoT-based streetlight Y-axis surveillance system for pole fall detection S.L.Y.S. - Elvar Ágúst Ólafsson 1974-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54677</guid>
-    </item>
-    <item>
       <title>Automated micro hydroponic system for domestic applications</title>
       <link>https://skemman.is/handle/1946/54678</link>
       <description>Automated micro hydroponic system for domestic applications - Hermann Ingi Pálsson 1991-</description>
       <guid isPermaLink="false">https://skemman.is/handle/1946/54678</guid>
+    </item>
+    <item>
+      <title>An IoT-based streetlight Y-axis surveillance system for pole fall detection S.L.Y.S.</title>
+      <link>https://skemman.is/handle/1946/54677</link>
+      <description>An IoT-based streetlight Y-axis surveillance system for pole fall detection S.L.Y.S. - Elvar Ágúst Ólafsson 1974-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54677</guid>
     </item>
     <item>
       <title>Snjallvaktari fyrir gámaflutning</title>
@@ -145,18 +157,6 @@
       <link>https://skemman.is/handle/1946/54657</link>
       <description>Benni-Bot: Dynamic spherical rolling robot with extensible legs capable of traversing rocky terrain - Benedikt Jökull Helgason 2000-</description>
       <guid isPermaLink="false">https://skemman.is/handle/1946/54657</guid>
-    </item>
-    <item>
-      <title>Spectrally Sensing the Forest for the Trees: Assessing the Feasibility of Reflectance Spectroscopy for Quantification of Forest Carbon</title>
-      <link>https://skemman.is/handle/1946/54654</link>
-      <description>Spectrally Sensing the Forest for the Trees: Assessing the Feasibility of Reflectance Spectroscopy for Quantification of Forest Carbon - Michael Alex Ehlinger 1995-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54654</guid>
-    </item>
-    <item>
-      <title>The Empty Vessel: Semantic Elasticity and Canon Formation in Fahrenheit 451 and The Hunger Games</title>
-      <link>https://skemman.is/handle/1946/54656</link>
-      <description>The Empty Vessel: Semantic Elasticity and Canon Formation in Fahrenheit 451 and The Hunger Games - Jennifer Galbraith 1978-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54656</guid>
     </item>
   </channel>
 </rss>
