@@ -7,7 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>is</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:16:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:36:19 +0000</lastBuildDate>
+    <item>
+      <title>Fjarvinna og viðverumenning: Viðhorf stjórnenda í breyttu vinnuumhverfi</title>
+      <link>https://skemman.is/handle/1946/54682</link>
+      <description>Fjarvinna og viðverumenning: Viðhorf stjórnenda í breyttu vinnuumhverfi - Hrafnhildur Veturliðadóttir 1981-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54682</guid>
+    </item>
     <item>
       <title>Assessing the feasibility of photo-ID of harbour porpoises (Phocoena phocoena) from opportunistic observations</title>
       <link>https://skemman.is/handle/1946/54680</link>
@@ -151,12 +157,6 @@
       <link>https://skemman.is/handle/1946/54658</link>
       <description>Indoor Environmental Disturbance Detection for Air Quality Decision Support - Karl Aron Bender 1992-</description>
       <guid isPermaLink="false">https://skemman.is/handle/1946/54658</guid>
-    </item>
-    <item>
-      <title>Benni-Bot: Dynamic spherical rolling robot with extensible legs capable of traversing rocky terrain</title>
-      <link>https://skemman.is/handle/1946/54657</link>
-      <description>Benni-Bot: Dynamic spherical rolling robot with extensible legs capable of traversing rocky terrain - Benedikt Jökull Helgason 2000-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54657</guid>
     </item>
   </channel>
 </rss>
