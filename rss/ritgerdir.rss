@@ -7,7 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>is</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:44:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:17:28 +0000</lastBuildDate>
+    <item>
+      <title>Sendero Luminoso: estudio del discurso de sus militantes.</title>
+      <link>https://skemman.is/handle/1946/54683</link>
+      <description>Sendero Luminoso: estudio del discurso de sus militantes. - Ingri Carolina Mendoza Castillo 1986-</description>
+      <guid isPermaLink="false">https://skemman.is/handle/1946/54683</guid>
+    </item>
     <item>
       <title>Fjarvinna og viðverumenning: Viðhorf stjórnenda í breyttu vinnuumhverfi</title>
       <link>https://skemman.is/handle/1946/54682</link>
@@ -151,12 +157,6 @@
       <link>https://skemman.is/handle/1946/54660</link>
       <description>Design and Evaluation of a Stationary Motorized Elbow Rehabilitation Prototype - Stefán Andri Óskarsson 2001-</description>
       <guid isPermaLink="false">https://skemman.is/handle/1946/54660</guid>
-    </item>
-    <item>
-      <title>Indoor Environmental Disturbance Detection for Air Quality Decision Support</title>
-      <link>https://skemman.is/handle/1946/54658</link>
-      <description>Indoor Environmental Disturbance Detection for Air Quality Decision Support - Karl Aron Bender 1992-</description>
-      <guid isPermaLink="false">https://skemman.is/handle/1946/54658</guid>
     </item>
   </channel>
 </rss>
